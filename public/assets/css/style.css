@@ -1,0 +1,301 @@
+@font-face {
+  font-family: 'yekan';
+  src: url('/fonts/Yekan.woff') format('woff'),
+       url('/fonts/MyFont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'yekan', sans-serif;
+    color: #696969;
+}
+
+body {
+    background: #f5f7fa;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* سایدبار */
+.sidebar {
+    background: #eee;
+
+    width: 280px;
+    padding: 2rem 1.5rem;
+    color: #ADADAD;
+    height: 100vh;
+    position: fixed;
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+.sidebar-header h2 {
+    font-size: 1.3rem;
+    margin-right: 0.8rem;
+}
+
+.sidebar-menu {
+    list-style: none;
+}
+
+.sidebar-menu li {
+    margin-bottom: 0.8rem;
+}
+
+.sidebar-menu a {
+    color: #696969;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s;
+    font-size: 18px;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: white;
+    color: #696969;
+}
+
+.sidebar-menu i {
+    margin-left: 0.8rem;
+    font-size: 1.1rem;
+}
+
+/* محتوای اصلی */
+.main-content {
+    margin-right: 280px;
+    width: 100%;
+    padding: 2.5rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    color: #333;
+    font-size: 1.8rem;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+}
+
+.user-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 1rem;
+}
+
+/* کارت‌های آماری */
+.stats-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.stat-card h3 {
+    color: #555;
+    font-size: 1rem;
+}
+
+.stat-card .card-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.card-1 {
+    border-top: 4px solid #6a11cb;
+}
+
+.card-2 {
+    border-top: 4px solid #2575fc;
+}
+
+.card-3 {
+    border-top: 4px solid #ff6b6b;
+}
+
+/* جدول آخرین ثبت‌نام‌ها */
+.recent-registrations {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.recent-registrations h2 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: right;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #f9f9f9;
+    color: #666;
+    font-weight: 500;
+}
+
+tr:hover {
+    background: #f5f7fa;
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.status.active {
+    background: #e3f7ed;
+    color: #1dd1a1;
+}
+
+.status.inactive {
+    background: #ffebee;
+    color: #ff6b6b;
+}
+
+.page-header a {
+    padding: 1rem;
+    background: #272727;
+    border-radius: 2rem;
+    margin-bottom: 2rem;
+    color: #fff;
+}
+
+.page-header {
+    padding-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+
+form>h1 {
+    font-size: 2rem;
+    padding: 10px;
+    font-weight: bold;
+
+}
+
+.line {
+    width: 100%;
+    background-color: rgb(201, 201, 201);
+    height: 5px;
+    margin: 5px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+    /* مهم برای محاسبه یکسان عرض */
+    height: 44px;
+    
+}
+
+/* برای رفع مشکل select در مرورگرهای مختلف */
+.form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: left 10px center;
+    background-size: 1em;
+    padding-right: 30px;
+    /* فضای کافی برای آیکون */
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+form>button {
+    background-color: #ddd;
+    padding: 15px;
+    border-radius: 15px;
+    padding-right: 25px;
+    padding-left: 25px;
+    border: 2px solid #eee;
+}
+
+form>button:hover {
+    cursor: pointer;
+}
+
+.errormessage {
+    background: rgb(241, 40, 40);
+    padding: 10px;
+    color: white;
+    padding-bottom: 10px;
+    
+}
