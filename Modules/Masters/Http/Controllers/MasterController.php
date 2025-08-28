@@ -24,9 +24,13 @@ class MasterController extends Controller
     }
     public function store(MasterRequest $request){
         Master::create([
-            'name'  => $request->full_name,
+            'name'  => $request->name,
             'nat_code'  => $request->nat_code,
             'pay'  => $request->pay,
+            'phone' => $request->phone,
+            'paycart' => $request->paycart,
+            'degree' => $request->degree,
+            'address' => $request->address
 
         ]);
     }

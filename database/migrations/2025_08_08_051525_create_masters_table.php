@@ -15,10 +15,16 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('nat_code');
-            $table->string('student_code')->nullable();
+            
             $table->string('phone');
             $table->text('address');
-            $table->string('degree');
+            $table->enum('degree', [
+                'دیپلم',
+                ' فوق دیپلم',
+                'کارشناسی',
+                'کارشناسی ارشد ',
+                'دکتری',
+            ]);
             $table->string('paycart');
             $table->integer('pay');
             $table->timestamps();

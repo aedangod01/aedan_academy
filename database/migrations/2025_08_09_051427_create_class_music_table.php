@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('name');
             $table->integer('price');
             $table->string("limit");
-            $table->string("mast_id");
+          
             $table->integer('duration');
             $table->timestamps();
         });

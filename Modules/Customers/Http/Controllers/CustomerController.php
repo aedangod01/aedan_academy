@@ -13,9 +13,10 @@ use App\Models\Master;
 class CustomerController extends Controller
 {
     public function index(){
-        $customers = Customer::all();
-        
-        return view('Customers.all_customer', compact('customers'));
+        // $customers = Customer::all();
+        $customers = Customer::with(['classMusic', 'master', 'classMusic'])->get();
+
+        return view('customers.all_customer', compact('customers'));
     }
     public function create(){
         $classes = ClassMusic::all();

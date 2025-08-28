@@ -10,7 +10,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'yekan', sans-serif;
-    color: #696969;
+    /* color: #696969; */
 }
 
 body {
@@ -28,8 +28,7 @@ body {
     color: #ADADAD;
     height: 100vh;
     position: fixed;
-    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
-
+    box-shadow: 5px 0 15px rgba(7, 6, 3, 5.1);
 }
 
 .sidebar-header {
@@ -293,9 +292,56 @@ form>button:hover {
 }
 
 .errormessage {
-    background: rgb(241, 40, 40);
+     background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+            padding: 18px 25px;
+            color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(229, 62, 62, 0.3);
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid #ff3838;
+}
+.main-dashboard {
+   font-size: 1.5rem;
+   color: black !important;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.main-dashboard div{
+   
+    background: #eee;
     padding: 10px;
-    color: white;
-    padding-bottom: 10px;
+    padding: 3rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.main-dashboard img{
+   
+    width: 60px;
+}
+.items-main-dashboard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+.motivation h1{
+    font-size: 2rem;
+    text-align: center;
+    padding: 20px;
+}
+.motivation p {
+     text-align: center;
+    padding: 20px;
+    color: #ccc;
+}
+.search-bar {
+    padding: 20px;
+    background: #ccc;
+    margin: 10px;
+    border-radius: 5px;
     
 }

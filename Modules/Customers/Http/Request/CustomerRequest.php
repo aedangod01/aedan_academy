@@ -22,7 +22,7 @@ class CustomerRequest extends FormRequest
     {
         return [
             'full_name' => 'required',
-            'nat_code' => 'required',
+            'nat_code' => 'required|numeric|digits:10',
             'class_id' => 'required',
             'mast_id' => 'required'
         ];

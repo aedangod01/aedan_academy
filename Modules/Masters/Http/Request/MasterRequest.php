@@ -21,9 +21,13 @@ class MasterRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'name' => 'required',
-            'nat_code' => 'required',
-            'pay' => 'required'
+            'name' => 'required|min:3|max:20|alpha',
+            'nat_code' => 'required|regex:/^[0-9]{10}$/',
+            'pay' => 'required|numeric',
+            'phone' => 'required|numeric',
+            'degree' => 'required|alpha',
+            'paycart' => 'required|numeric',
+            'address' => 'required'
         ];
     }
 }

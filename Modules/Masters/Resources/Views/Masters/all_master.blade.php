@@ -4,7 +4,7 @@
     <!-- هدر صفحه -->
 
     <div class="page-header">
-        <a href="{{ route('master.create') }}">اضافه کردن هنرجو </a>
+        <a href="{{ route('master.create') }}">اضافه کردن هنرآموز </a>
     </div>
 
     <!-- جدول دانش‌آموزان -->

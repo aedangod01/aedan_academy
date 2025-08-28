@@ -15,8 +15,12 @@ return new class extends Migration
             $table->id();
             $table->string('full_name');
             $table->string('nat_code');
-            $table->string("class_id");
-            $table->string("mast_id");
+            
+            $table->unsignedBigInteger('class_id');
+            $table->unsignedBigInteger('mast_id');
+
+            $table->foreign('class_id')->references('id')->on('class_music');
+            $table->foreign('mast_id')->references('id')->on('masters');
             $table->timestamps();
         });
     }
